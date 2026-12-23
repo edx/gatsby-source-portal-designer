@@ -3,6 +3,10 @@
   "version": "1.0.0-semantically-released",
   "description": "",
   "main": "gatsby-node.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edx/gatsby-source-portal-designer.git"
+  },
   "publishConfig": {
     "access": "public"
   },
